@@ -6,6 +6,7 @@
 
 **Budget**: 10K allocated, 12K consumed.
 
+# Summary
 
 Current Merkle-Patricia Trie implementation in Besu: [github repo](https://github.com/hyperledger/besu/tree/dc4786705495165980d133381e0d213b48158558/ethereum/trie/src/main/java/org/hyperledger/besu/ethereum/trie)
 
