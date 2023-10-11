@@ -11,7 +11,7 @@
 Current Merkle-Patricia Trie implementation in Besu: [github repo](https://github.com/hyperledger/besu/tree/dc4786705495165980d133381e0d213b48158558/ethereum/trie/src/main/java/org/hyperledger/besu/ethereum/trie)
 
 The implementation follows closely the current implementation of Merkle-Patricia Trie in Besu and is implemented in the Java language.
-It is more than an MVP as it includes several not so trivial optimisations already like extensions and computing commitments in bashes.
+It is more than an MVP as it includes several not so trivial optimisations already like extensions and computing commitments in batches.
 However, following current design structure maximises the chance of integrating well with the client.
 
 ## Features
