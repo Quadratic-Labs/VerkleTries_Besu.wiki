@@ -6,7 +6,7 @@
 
 **Budget**: 20K
 
-## Plan
+# Plan
 
   * Integrate optimised verkle commitments identical to the target scheme as used by other clients: 
   
