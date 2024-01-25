@@ -28,3 +28,6 @@ Currently, state root generation is known to be suboptimal and is slower than fo
 
 We estimate the development effort including structuration, issue-board maintenance, code reviews, development, testings and meetings to be of 29 days.
 
+# Planning
+
+The 2nd milestone is closing, so we plan on working on this milestone from February to May 2024.
