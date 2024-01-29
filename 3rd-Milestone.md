@@ -26,7 +26,7 @@ Currently, state root generation is known to be suboptimal and is slower than fo
 
 # Sizing
 
-We estimate the development effort including structuration, issue-board maintenance, code reviews, development, testings and meetings to be of 29 days.
+We estimate the development effort including structuration, issue-board maintenance, code reviews, development, testings and meetings to be of the order of 50 days.
 
 # Planning
 
